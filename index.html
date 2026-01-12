@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>System Alert</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { 
+            background-color: #000; 
+            color: #ff0000; 
+            font-family: sans-serif; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body onload="startLoop()">
+
+    <div>
+        <h2>SYSTEM CRITICAL ERROR</h2>
+        <p>Please do not close this window...</p>
+    </div>
+
+    <script>
+        function startLoop() {
+            // আপনার দেওয়া সেই মেসেজটি এখানে লুপ আকারে সেট করা হয়েছে
+            alert("Alert!\n\nYour System has been Hacked!");
+            
+            // ০.৫ সেকেন্ড পর পর আবার আসবে
+            setTimeout(startLoop, 500);
+        }
+    </script>
+
+</body>
+</html>
